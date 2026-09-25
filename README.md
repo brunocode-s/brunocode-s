@@ -1,13 +1,12 @@
 # Hi, I'm Alain Bruno
 
-### A Frontend Developer building real products from Nigeria
+### A Frontend Developer building real products 
 
 <br/>
 
--  Final year **Computer Science** student at **FUOYE**
 -  Currently interning as a **Frontend Developer** at **DigitalFigures**
 -  Currently deepening my skills in **React**, **TypeScript** & **Full Stack Development**
--  Ask me about **React, JavaScript, .NET MAUI, Python**
+-  Ask me about **React, JavaScript**
 -  Reach me at **alainbrunoofficial@gmail.com**
 -  Fun fact: I've been coding since before uni and I'm still going
 
