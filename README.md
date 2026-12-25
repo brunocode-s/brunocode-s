@@ -8,7 +8,7 @@
 -  Currently deepening my skills in **React**, **TypeScript** & **Full Stack Development**
 -  Ask me about **React, JavaScript**
 -  Reach me at **alainbrunoofficial@gmail.com**
--  Fun fact: I've been coding since before uni and I'm still going
+-  Fun fact: I've been coding before uni and I'm still going
 
 <br/>
 
